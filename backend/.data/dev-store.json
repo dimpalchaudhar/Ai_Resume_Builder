@@ -1,0 +1,273 @@
+{
+  "users": [
+    {
+      "id": "0f0b26fa-2b3b-4097-babe-a1ff6720a358",
+      "_id": "0f0b26fa-2b3b-4097-babe-a1ff6720a358",
+      "createdAt": "2026-05-01T15:35:09.814Z",
+      "updatedAt": "2026-05-01T15:35:09.814Z",
+      "name": "pashant mane",
+      "email": "sushantmane6402@gamil.com",
+      "mobile": "9767323627",
+      "passwordHash": "7b4c808da808c16f214ad6fbe89a63f7f4433459208a0386af993f1b9ac5f55985a50391c65a7ea18abacef1d216d7bb7a0393026b49a7802312522e42885532",
+      "passwordSalt": "3b469e972d9a624d565c1574dade17af"
+    },
+    {
+      "id": "ac74e69f-b86b-4f82-801f-bb806884724f",
+      "_id": "ac74e69f-b86b-4f82-801f-bb806884724f",
+      "createdAt": "2026-05-01T16:02:20.347Z",
+      "updatedAt": "2026-05-01T16:02:20.347Z",
+      "name": "Sushant Mane",
+      "email": "aarav@example.com",
+      "mobile": "9198765432",
+      "passwordHash": "6251022e72dad045a5068d6b9d8d4633ace4940af4a67a8a25502c80a69e53ec8c21779bf237781ba89d0fe1498cb204fb6ed7e4993e9f20e861393947b8f9cb",
+      "passwordSalt": "26e42460634621cfba0eea2857945ea7"
+    },
+    {
+      "id": "256edb2a-b080-4311-aeb0-e1d1e6914bb4",
+      "_id": "256edb2a-b080-4311-aeb0-e1d1e6914bb4",
+      "createdAt": "2026-05-01T16:10:42.271Z",
+      "updatedAt": "2026-05-01T16:10:42.271Z",
+      "name": "Sneha jadhav",
+      "email": "sbmane4042@gmail.com",
+      "mobile": "9325510119",
+      "passwordHash": "fec02fb61e88efdcda50a1c3e459f03dbd4e60d52126e136f60b30dd2952aee1e1c79c935bdf720feffc7664ed9b89290933e5150eecf811dd6f1ccc73268519",
+      "passwordSalt": "ee106f38c906dbc768453045f9f02582"
+    },
+    {
+      "id": "1f0921ce-a795-4812-9d32-127a8fb4541a",
+      "_id": "1f0921ce-a795-4812-9d32-127a8fb4541a",
+      "createdAt": "2026-05-01T16:26:33.790Z",
+      "updatedAt": "2026-05-01T16:26:33.790Z",
+      "name": "Sushant Bajirao Mane",
+      "email": "sushantmane4042@gamil.com",
+      "mobile": "9767323627",
+      "passwordHash": "ef871a384a47e5f49ba5ecdfe54dc85010d8e88882b93fa255f9a7d81cf1dbf632da34f2183726c9b96393229ff5377a67f36441b671fc5d0343aff0bcbae5e9",
+      "passwordSalt": "ffffbf334826b49f4e3a1317cda2d051"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "76ee279a-7bb4-45a5-9c9f-1bc331d011e4",
+      "_id": "76ee279a-7bb4-45a5-9c9f-1bc331d011e4",
+      "createdAt": "2026-05-01T15:36:10.786Z",
+      "updatedAt": "2026-05-01T15:36:10.786Z",
+      "userId": "0f0b26fa-2b3b-4097-babe-a1ff6720a358",
+      "fullName": "Prashant Mane",
+      "email": "aarav@example.com",
+      "phone": "+91 98765 43210",
+      "role": "Frontend Developer",
+      "data": {
+        "_id": "",
+        "title": "Untitled Resume",
+        "personalInfo": {
+          "name": "Prashant Mane"
+        },
+        "template": "modern",
+        "personal": {
+          "fullName": "Prashant Mane",
+          "role": "Frontend Developer",
+          "email": "aarav@example.com",
+          "phone": "+91 98765 43210",
+          "location": "Bengaluru, India",
+          "website": "https://portfolio.example.com",
+          "linkedin": "https://linkedin.com/in/aarav",
+          "github": "https://github.com/aarav"
+        },
+        "summary": "Frontend developer with a strong eye for product detail, responsive UI design, and building smooth user experiences with React.",
+        "education": [
+          {
+            "school": "National Institute of Technology",
+            "degree": "B.Tech in Computer Science",
+            "startDate": "2019",
+            "endDate": "2023",
+            "details": "Focused on software engineering, data structures, and UI development.",
+            "marks": "8.5",
+            "marksType": "CGPA"
+          }
+        ],
+        "experience": [
+          {
+            "company": "PixelForge Studio",
+            "role": "React Developer Intern",
+            "startDate": "2023",
+            "endDate": "2024",
+            "highlights": "Built reusable UI components, improved page load performance, and collaborated with designers to launch responsive client dashboards."
+          }
+        ],
+        "skills": {
+          "languages": "JavaScript, TypeScript, HTML, CSS",
+          "frameworks": "React, Vite, Express",
+          "tools": "Git, Figma, MongoDB, Tailwind CSS",
+          "soft": "Communication, teamwork, ownership"
+        },
+        "templateSettings": {
+          "accentColor": "#2563eb",
+          "layout": "split"
+        },
+        "projects": [
+          {
+            "name": "AI Resume Builder",
+            "techStack": "React, Node.js, MongoDB, Ollama",
+            "link": "https://github.com/example/ai-resume-builder",
+            "description": "Developed a full-stack web app for generating polished resumes with editable templates, local AI enhancement, and PDF export."
+          }
+        ],
+        "createdAt": "",
+        "updatedAt": "",
+        "fullName": "Prashant Mane",
+        "email": "aarav@example.com",
+        "phone": "+91 98765 43210",
+        "role": "Frontend Developer"
+      }
+    },
+    {
+      "id": "30fb818d-9d3a-47aa-bc13-d7bde05ff585",
+      "_id": "30fb818d-9d3a-47aa-bc13-d7bde05ff585",
+      "createdAt": "2026-05-01T16:11:02.271Z",
+      "updatedAt": "2026-05-01T16:11:30.844Z",
+      "userId": "256edb2a-b080-4311-aeb0-e1d1e6914bb4",
+      "fullName": "Aarav Mehta",
+      "email": "aarav@example.com",
+      "phone": "+91 98765 43210",
+      "role": "Frontend Developer",
+      "data": {
+        "_id": "30fb818d-9d3a-47aa-bc13-d7bde05ff585",
+        "title": "Untitled Resume",
+        "personalInfo": {
+          "name": "Aarav Mehta"
+        },
+        "template": "ats-friendly",
+        "personal": {
+          "fullName": "Aarav Mehta",
+          "role": "Frontend Developer",
+          "email": "aarav@example.com",
+          "phone": "+91 98765 43210",
+          "location": "Bengaluru, India",
+          "website": "https://portfolio.example.com",
+          "linkedin": "https://linkedin.com/in/aarav",
+          "github": "https://github.com/aarav"
+        },
+        "summary": "Frontend developer with a strong eye for product detail, responsive UI design, and building smooth user experiences with React.",
+        "education": [
+          {
+            "school": "National Institute of Technology",
+            "degree": "B.Tech in Computer Science",
+            "startDate": "2019",
+            "endDate": "2023",
+            "details": "Focused on software engineering, data structures, and UI development.",
+            "marks": "8.5",
+            "marksType": "CGPA"
+          }
+        ],
+        "experience": [
+          {
+            "company": "PixelForge Studio",
+            "role": "React Developer Intern",
+            "startDate": "2023",
+            "endDate": "2024",
+            "highlights": "Built reusable UI components, improved page load performance, and collaborated with designers to launch responsive client dashboards."
+          }
+        ],
+        "skills": {
+          "languages": "JavaScript, TypeScript, HTML, CSS",
+          "frameworks": "React, Vite, Express",
+          "tools": "Git, Figma, MongoDB, Tailwind CSS",
+          "soft": "Communication, teamwork, ownership"
+        },
+        "templateSettings": {
+          "accentColor": "#2563eb",
+          "layout": "split"
+        },
+        "projects": [
+          {
+            "name": "AI Resume Builder",
+            "techStack": "React, Node.js, MongoDB, Ollama",
+            "link": "https://github.com/example/ai-resume-builder",
+            "description": "Developed a full-stack web app for generating polished resumes with editable templates, local AI enhancement, and PDF export."
+          }
+        ],
+        "createdAt": "",
+        "updatedAt": "",
+        "fullName": "Aarav Mehta",
+        "email": "aarav@example.com",
+        "phone": "+91 98765 43210",
+        "role": "Frontend Developer",
+        "userId": "256edb2a-b080-4311-aeb0-e1d1e6914bb4"
+      }
+    },
+    {
+      "id": "28e72341-9193-489e-8b76-dad97e19ef3c",
+      "_id": "28e72341-9193-489e-8b76-dad97e19ef3c",
+      "createdAt": "2026-05-01T16:27:31.573Z",
+      "updatedAt": "2026-05-01T16:27:31.573Z",
+      "userId": "1f0921ce-a795-4812-9d32-127a8fb4541a",
+      "fullName": "Aarav Mehta",
+      "email": "aarav@example.com",
+      "phone": "+91 98765 43210",
+      "role": "Frontend Developer",
+      "data": {
+        "_id": "",
+        "title": "Untitled Resume",
+        "personalInfo": {
+          "name": "Aarav Mehta"
+        },
+        "template": "modern",
+        "personal": {
+          "fullName": "Aarav Mehta",
+          "role": "Frontend Developer",
+          "email": "aarav@example.com",
+          "phone": "+91 98765 43210",
+          "location": "Bengaluru, India",
+          "website": "https://portfolio.example.com",
+          "linkedin": "https://linkedin.com/in/aarav",
+          "github": "https://github.com/aarav"
+        },
+        "summary": "Frontend developer with a strong eye for product detail, responsive UI design, and building smooth user experiences with React.",
+        "education": [
+          {
+            "school": "National Institute of Technology",
+            "degree": "B.Tech in Computer Science",
+            "startDate": "2019",
+            "endDate": "2023",
+            "details": "Focused on software engineering, data structures, and UI development.",
+            "marks": "8.5",
+            "marksType": "CGPA"
+          }
+        ],
+        "experience": [
+          {
+            "company": "PixelForge Studio",
+            "role": "React Developer Intern",
+            "startDate": "2023",
+            "endDate": "2024",
+            "highlights": "Built reusable UI components, improved page load performance, and collaborated with designers to launch responsive client dashboards."
+          }
+        ],
+        "skills": {
+          "languages": "JavaScript, TypeScript, HTML, CSS",
+          "frameworks": "React, Vite, Express",
+          "tools": "Git, Figma, MongoDB, Tailwind CSS",
+          "soft": "Communication, teamwork, ownership"
+        },
+        "templateSettings": {
+          "accentColor": "#2563eb",
+          "layout": "split"
+        },
+        "projects": [
+          {
+            "name": "AI Resume Builder",
+            "techStack": "React, Node.js, MongoDB, Ollama",
+            "link": "https://github.com/example/ai-resume-builder",
+            "description": "Developed a full-stack web app for generating polished resumes with editable templates, local AI enhancement, and PDF export."
+          }
+        ],
+        "createdAt": "",
+        "updatedAt": "",
+        "fullName": "Aarav Mehta",
+        "email": "aarav@example.com",
+        "phone": "+91 98765 43210",
+        "role": "Frontend Developer"
+      }
+    }
+  ]
+}
